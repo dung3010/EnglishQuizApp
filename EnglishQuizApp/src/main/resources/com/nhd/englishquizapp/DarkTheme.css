@@ -1,0 +1,29 @@
+.container {
+    -fx-background-color: #121212;
+    -fx-alignment: CENTER;
+    -fx-spacing: 15;
+}
+
+* {
+        -fx-font-family: Verdana;
+}
+
+
+
+.Subject {
+    -fx-font-size: 40;
+    -fx-font-weight: bold;
+    -fx-stroke: gold;
+    -fx-stroke-width: 5;
+    -fx-fill: #FFFFFF;
+}
+
+.Button {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+    -fx-pref-width: 200;
+}
